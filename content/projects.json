@@ -129,7 +129,7 @@
     "role": "Senior Product Manager / Product Owner",
     "meta": "Globant · Dec 2025–present (on Disney since Jul 2022)",
     "cardMeta": "Senior PM · Globant · 2022–present",
-    "cardResult": "10+ features per PI · releases every 2 weeks · team of 20, 7 connected teams",
+    "cardResult": "10+ features per PI · releases every 2 weeks · team of ~35, 7 connected teams",
     "layout": "wide",
     "coverBg": "assets/img/bg-disney.jpg",
     "coverFlow": [
@@ -144,7 +144,7 @@
       "situation": "Partners had to ask our team every time they wanted a new product online, and business requirements kept drifting away from the technical criteria dev and QA built against.",
       "task": "Remove both bottlenecks without slowing down a platform the business depends on.",
       "action": "I changed the partner UI so partners create their own products, and moved PRDs into an AI-assisted repo where requirements and technical criteria are checked against each other before each sprint.",
-      "result": "10+ features per PI · releases every 2 weeks · a team of 20 working with 7 connected teams"
+      "result": "10+ features per PI · releases every 2 weeks · a team of around 35 working with 7 connected teams"
     },
     "numbers": [
       {
@@ -156,11 +156,11 @@
         "label": "release cycle"
       },
       {
-        "value": "20",
+        "value": "~35",
         "label": "people on the team"
       },
       {
-        "value": "US$2M",
+        "value": "US$1M",
         "label": "account P&L"
       }
     ],
@@ -203,6 +203,73 @@
       }
     ],
     "footer": "Details about the platform itself stay confidential."
+  },
+  {
+    "slug": "ai-command-center",
+    "name": "Sprint command center",
+    "tagline": "Planning each sprint and PI from real capacity, not from gut feel.",
+    "role": "Product lead · built it with Claude",
+    "meta": "Globant · Disney Parks · 2026",
+    "cardMeta": "Built with Claude · Disney Parks · 2026",
+    "cardResult": "Capacity, delivery metrics, PR reviews, risks and retros in one place",
+    "layout": "wide",
+    "cover": "assets/img/cc-trends.jpg",
+    "coverAlt": "Command center trends: committed vs delivered points and tickets per sprint",
+    "coverPosition": "left top",
+    "star": {
+      "situation": "Capacity, delivery metrics, PR reviews, risks and retros for a team of around 35 lived in different tools, and reporting took time away from product decisions.",
+      "task": "Decide with data what goes into each PI and each sprint, based on the capacity the team really has.",
+      "action": "I built a command center with Claude, connected to Jira and GitHub. It shows capacity after vacations and absences, velocity, throughput, quality, carry-overs, defects, PR review metrics, risks and retros.",
+      "result": "Less time on reporting, more on decisions and business needs · room to start a partner knowledge base"
+    },
+    "sections": [
+      {
+        "type": "images",
+        "title": "What it shows",
+        "items": [
+          {
+            "image": "assets/img/cc-planning.jpg",
+            "alt": "Sprint planning view: capacity, committed points and load per person, for QA and dev",
+            "caption": "Next sprint: capacity per person against what's committed. Over 100% means something has to come out."
+          }
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          {
+            "image": "assets/img/cc-effectiveness.jpg",
+            "alt": "Effectiveness per person: delivered over committed points per sprint",
+            "caption": "Delivered over committed, per person and per sprint, with carry-overs marked."
+          }
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          {
+            "image": "assets/img/cc-quality.jpg",
+            "alt": "Quality charts: share of delivered tickets that caused defects, and defects closed per sprint by priority",
+            "caption": "Quality: defects our own tickets caused, and defects closed per sprint by priority."
+          }
+        ]
+      },
+      {
+        "type": "list",
+        "title": "Where else I use AI",
+        "items": [
+          "**Working HTML prototypes.** I refine them with the business, and once the PRD is approved I use them to explain the feature to architecture, dev and QA.",
+          "**A skill for epics and user stories.** It applies our Definition of Ready and Definition of Done to every Jira ticket, logs defects and maps dependencies, so engineering gets clarity fast.",
+          "**Defect triage.** A skill that tells quickly whether a defect needs a code change or came from a data or product setup mistake.",
+          "**Demo videos.** Claude builds them from the PRs and tickets engineering completed."
+        ]
+      },
+      {
+        "type": "text",
+        "title": "What changed",
+        "body": "I spend less time building reports and more time deciding with data and defining what the business needs. It also gave me room to start a knowledge base for our partners, with videos made with Claude, to prevent defects caused by wrong setup or use of the services."
+      }
+    ]
   },
   {
     "slug": "acero-y-concreto",
