@@ -213,10 +213,9 @@
     "cardMeta": "Built with Claude · Disney Parks · 2026",
     "cardResult": "Capacity, delivery metrics, PR reviews, risks and retros in one place",
     "layout": "wide",
-    "coverStat": {
-      "value": "1 place",
-      "label": "to decide what goes into each sprint"
-    },
+    "cover": "assets/img/cc-trends.jpg",
+    "coverAlt": "Command center trends: committed vs delivered points and tickets per sprint",
+    "coverPosition": "left top",
     "star": {
       "situation": "Capacity, delivery metrics, PR reviews, risks and retros for a team of around 35 lived in different tools, and reporting took time away from product decisions.",
       "task": "Decide with data what goes into each PI and each sprint, based on the capacity the team really has.",
@@ -224,6 +223,37 @@
       "result": "Less time on reporting, more on decisions and business needs · room to start a partner knowledge base"
     },
     "sections": [
+      {
+        "type": "images",
+        "title": "What it shows",
+        "items": [
+          {
+            "image": "assets/img/cc-planning.jpg",
+            "alt": "Sprint planning view: capacity, committed points and load per person, for QA and dev",
+            "caption": "Next sprint: capacity per person against what's committed. Over 100% means something has to come out."
+          }
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          {
+            "image": "assets/img/cc-effectiveness.jpg",
+            "alt": "Effectiveness per person: delivered over committed points per sprint",
+            "caption": "Delivered over committed, per person and per sprint, with carry-overs marked."
+          }
+        ]
+      },
+      {
+        "type": "images",
+        "items": [
+          {
+            "image": "assets/img/cc-quality.jpg",
+            "alt": "Quality charts: share of delivered tickets that caused defects, and defects closed per sprint by priority",
+            "caption": "Quality: defects our own tickets caused, and defects closed per sprint by priority."
+          }
+        ]
+      },
       {
         "type": "list",
         "title": "Where else I use AI",
